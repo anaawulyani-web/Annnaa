@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dff1ff"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css"><title>Annnaa list 🌸</title>
+</head>
+<body>
+<header><div><p class="eyebrow">YOUR LITTLE DAILY COMPANION</p><h1>Annnaa list <span>🌸</span></h1><p id="dateLine">Hari ini adalah hari baru.</p></div><div class="avatar">A</div></header>
+<main>
+<section class="welcome"><div><p>LET'S MAKE TODAY COUNT</p><h2>Pelan-pelan, yang penting konsisten ✨</h2><small>Setiap langkah kecil tetap berarti.</small></div></section>
+<section class="progress card"><div class="line"><b>Today's progress</b><strong id="progressText">0%</strong></div><div class="track"><div id="progressBar"></div></div></section>
+
+  <nav>
+</><button class="tab active" data-tab="today">Today</button><button class="tab" data-tab="habits">Habits</button><button class="tab" data-tab="care">Self-care</button></nav>
+<section id="calendar" class="panel">
+  <p class="eyebrow">PLAN YOUR DAYS</p>
+  <h2>Kalender bulanan 📅</h2>
+
+  <div class="calendar-card">
+    <div class="calendar-heading">
+      <button id="prevMonth">‹</button>
+      <strong id="monthTitle"></strong>
+      <button id="nextMonth">›</button>
+    </div>
+
+    <div class="calendar-weekdays">
+      <span>Sen</span><span>Sel</span><span>Rab</span>
+      <span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span>
+    </div>
+
+    <div id="calendarDays" class="calendar-days"></div>
+  </div>
+
+  <div class="agenda-heading">
+    <h3 id="selectedDateTitle">Agenda</h3>
+    <button id="addAgenda" class="plus">＋</button>
+  </div>
+
+  <div id="agendaList"></div>
+</section>
+    <button class="tab" data-tab="calendar">Calendar</button>
+<section id="today" class="panel active"><div class="section-title"><div><p class="eyebrow">YOUR PLAN</p><h2>Jadwal hari ini</h2></div><button id="addTask" class="plus">＋</button></div><div id="taskList"></div></section>
+<section id="habits" class="panel"><p class="eyebrow">SMALL STEPS</p><h2>Kebiasaan baik</h2><div id="habitList"></div></section>
+<section id="care" class="panel"><p class="eyebrow">TAKE CARE OF YOU</p><h2>Self-care checklist</h2><div id="careList"></div></section>
+<footer>Made with care for Annnaa 🌷</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
